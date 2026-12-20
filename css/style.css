@@ -1068,3 +1068,18 @@ input:focus, select:focus, textarea:focus {
   .step-actions .btn { width: 100%; }
   .hero-ctas .btn, .cta-actions .btn { width: 100%; }
 }
+
+/* Cottage logo */
+.logo { gap: 12px; }
+.logo .logo-mark { height: 50px; width: auto; display: block; }
+.logo .wordmark { align-items: flex-start; }
+.logo .wordmark .wm-name { font-size: 2.15rem; }
+.logo .wordmark .wm-sub { font-size: 0.6rem; padding-left: 0; }
+.foot-logo { background: #FAF8F4; padding: 12px 18px; border-radius: 12px; }
+.foot-logo img { height: auto; width: 170px; display: block; }
+@media (max-width: 640px) {
+  .logo .logo-mark { height: 38px; }
+  .logo .wordmark .wm-name { font-size: 1.8rem; }
+  .logo .wordmark .wm-sub { font-size: 0.52rem; }
+  .foot-logo img { width: 150px; }
+}

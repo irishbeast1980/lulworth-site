@@ -6,6 +6,8 @@
 <title>UK Short-Term Lets &amp; Serviced Accommodation | Lulworth Management</title>
 <meta name="description" content="Lulworth Management: UK short-term lets and serviced accommodation for guests and property owners.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <style>@font-face {
   font-family: 'Cormorant Garamond';
   font-style: normal;
@@ -1115,6 +1117,21 @@ input:focus, select:focus, textarea:focus {
   .step-actions .btn { width: 100%; }
   .hero-ctas .btn, .cta-actions .btn { width: 100%; }
 }
+
+/* Cottage logo */
+.logo { gap: 12px; }
+.logo .logo-mark { height: 50px; width: auto; display: block; }
+.logo .wordmark { align-items: flex-start; }
+.logo .wordmark .wm-name { font-size: 2.15rem; }
+.logo .wordmark .wm-sub { font-size: 0.6rem; padding-left: 0; }
+.foot-logo { background: #FAF8F4; padding: 12px 18px; border-radius: 12px; }
+.foot-logo img { height: auto; width: 170px; display: block; }
+@media (max-width: 640px) {
+  .logo .logo-mark { height: 38px; }
+  .logo .wordmark .wm-name { font-size: 1.8rem; }
+  .logo .wordmark .wm-sub { font-size: 0.52rem; }
+  .foot-logo img { width: 150px; }
+}
 </style>
 </head>
 <body>
@@ -1135,7 +1152,7 @@ input:focus, select:focus, textarea:focus {
 </div>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Lulworth Management home"><span class="wordmark" aria-label="Lulworth Management"><span class="wm-name">Lulworth</span><span class="wm-sub">MANAGEMENT</span></span></a>
+    <a class="logo" href="index.html" aria-label="Lulworth Management home"><img class="logo-mark" src="images/logo-mark.png" alt="" width="50" height="50"><span class="wordmark" aria-label="Lulworth Management"><span class="wm-name">Lulworth</span><span class="wm-sub">MANAGEMENT</span></span></a>
     <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <ul class="menu" id="menu">
       <li><a href="index.html" class=active>Home</a></li><li><a href="about.html">About</a></li><li><a href="team.html">Meet the Team</a></li><li><a href="services.html">Services</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html">Contact</a></li>
@@ -1334,7 +1351,7 @@ input:focus, select:focus, textarea:focus {
   <div class="wrap">
     <div class="fgrid-foot">
       <div>
-        <a class="foot-logo" href="index.html"><span class="wordmark" aria-label="Lulworth Management"><span class="wm-name">Lulworth</span><span class="wm-sub">MANAGEMENT</span></span></a>
+        <a class="foot-logo" href="index.html"><img src="images/logo-full.png" alt="Lulworth Management logo" width="180"></a>
         <p>Thoughtfully managed short-term lets and serviced accommodation in the UK. Personal service for guests and property owners.</p>
       </div>
       <div>
